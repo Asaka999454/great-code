@@ -1,0 +1,3 @@
+﻿  text.c
+D:\代码库\2026\project_26_12_2\project_26_12_2\text.c(76,9): warning C4244: “return”: 从“double”转换到“int”，可能丢失数据
+  project_26_12_2.vcxproj -> D:\代码库\2026\project_26_12_2\x64\Debug\project_26_12_2.exe

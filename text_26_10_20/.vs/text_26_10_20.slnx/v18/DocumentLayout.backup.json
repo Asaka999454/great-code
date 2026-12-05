@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u4EE3\u7801\u5E93\\2026\\text_26_10_20\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9BA8C6F6-89D2-4A86-93C8-EABE8B5C3C20}|text_26_10_20\\text_26_10_20.vcxproj|D:\\\u4EE3\u7801\u5E93\\2026\\text_26_10_20\\text_26_10_20\\CSY.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9BA8C6F6-89D2-4A86-93C8-EABE8B5C3C20}|text_26_10_20\\text_26_10_20.vcxproj|solutionrelative:text_26_10_20\\CSY.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u4EE3\u7801\u5E93\\2026\\tect_26_10_19\\tect_26_10_19\\first.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "first.c",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u5E93\\2026\\tect_26_10_19\\tect_26_10_19\\first.c",
+              "RelativeDocumentMoniker": "..\\tect_26_10_19\\tect_26_10_19\\first.c",
+              "ToolTip": "D:\\\u4EE3\u7801\u5E93\\2026\\tect_26_10_19\\tect_26_10_19\\first.c",
+              "RelativeToolTip": "..\\tect_26_10_19\\tect_26_10_19\\first.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-10-20T11:21:55.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CSY.c",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u5E93\\2026\\text_26_10_20\\text_26_10_20\\CSY.c",
+              "RelativeDocumentMoniker": "text_26_10_20\\CSY.c",
+              "ToolTip": "D:\\\u4EE3\u7801\u5E93\\2026\\text_26_10_20\\text_26_10_20\\CSY.c",
+              "RelativeToolTip": "text_26_10_20\\CSY.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-10-20T11:07:19.806Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

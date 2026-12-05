@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u4EE3\u7801\u5E93\\2026\\text_26_11_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F22C596B-5C57-446A-BF48-325BDD3A1FAC}|text_26_11_5\\text_26_11_5.vcxproj|D:\\\u4EE3\u7801\u5E93\\2026\\text_26_11_5\\text_26_11_5\\csy.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F22C596B-5C57-446A-BF48-325BDD3A1FAC}|text_26_11_5\\text_26_11_5.vcxproj|solutionrelative:text_26_11_5\\csy.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "csy.c",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u5E93\\2026\\text_26_11_5\\text_26_11_5\\csy.c",
+              "RelativeDocumentMoniker": "text_26_11_5\\csy.c",
+              "ToolTip": "D:\\\u4EE3\u7801\u5E93\\2026\\text_26_11_5\\text_26_11_5\\csy.c",
+              "RelativeToolTip": "text_26_11_5\\csy.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-11-05T08:51:55.251Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

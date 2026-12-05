@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u4EE3\u7801\u5E93\\2026\\text_11_6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84A5563E-FD07-4D8B-A982-3157ED1E903A}|text_11_6\\text_11_6.vcxproj|D:\\\u4EE3\u7801\u5E93\\2026\\text_11_6\\text_11_6\\scanf.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{84A5563E-FD07-4D8B-A982-3157ED1E903A}|text_11_6\\text_11_6.vcxproj|solutionrelative:text_11_6\\scanf.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "scanf.c",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u5E93\\2026\\text_11_6\\text_11_6\\scanf.c",
+              "RelativeDocumentMoniker": "text_11_6\\scanf.c",
+              "ToolTip": "D:\\\u4EE3\u7801\u5E93\\2026\\text_11_6\\text_11_6\\scanf.c",
+              "RelativeToolTip": "text_11_6\\scanf.c",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-11-07T15:05:55.452Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
