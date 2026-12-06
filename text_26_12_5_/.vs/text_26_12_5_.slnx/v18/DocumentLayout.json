@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_5_\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5AC2B84-4490-46E2-971A-077DB10D79DA}|text_26_12_5_\\text_26_12_5_.vcxproj|D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_5_\\text_26_12_5_\\csy.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5AC2B84-4490-46E2-971A-077DB10D79DA}|text_26_12_5_\\text_26_12_5_.vcxproj|solutionrelative:text_26_12_5_\\csy.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "csy.c",
+              "DocumentMoniker": "D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_5_\\text_26_12_5_\\csy.c",
+              "RelativeDocumentMoniker": "text_26_12_5_\\csy.c",
+              "ToolTip": "D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_5_\\text_26_12_5_\\csy.c",
+              "RelativeToolTip": "text_26_12_5_\\csy.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-06T10:39:14.29Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
