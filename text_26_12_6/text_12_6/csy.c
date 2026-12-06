@@ -39,7 +39,7 @@ bool is_leap_year(int year);//函数的声明
 int main()
 {
 	int year = 0;
-	scanf("%d",&year);
+	scanf("%d", &year);
 	int r = is_leap_year(year);//函数的调用
 
 	if (r == 1)

@@ -15,10 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Tao qian diao yong and lian shi fang wen.c">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="funcition de sheng min he din yi.c">
+    <ClCompile Include="csy.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
