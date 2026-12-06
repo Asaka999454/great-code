@@ -34,7 +34,7 @@
 //}
 //
 
-bool is_leap_year(year);//函数的声明
+bool is_leap_year(int year);//函数的声明
 
 int main()
 {
@@ -51,9 +51,9 @@ int main()
 }
 
 //函数的定义
-bool is_leap_year(year)
+bool is_leap_year(int year)
 {
-	if ((year % 4 == 0) && (year % 100 != 0) || (year % 400 != 0))
+	if ((year % 4 == 0) && (year % 100 != 0) || (year % 400 == 0))
 		return 1;
 	else
 		return 0;
