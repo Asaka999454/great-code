@@ -1,0 +1,60 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{558B1821-B591-40E1-B25E-DC3037A62740}|text_26_12_9\\text_26_12_9.vcxproj|D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_9\\text_26_12_9\\CSY.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{558B1821-B591-40E1-B25E-DC3037A62740}|text_26_12_9\\text_26_12_9.vcxproj|solutionrelative:text_26_12_9\\CSY.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{558B1821-B591-40E1-B25E-DC3037A62740}|text_26_12_9\\text_26_12_9.vcxproj|D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_9\\text_26_12_9\\CSY2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{558B1821-B591-40E1-B25E-DC3037A62740}|text_26_12_9\\text_26_12_9.vcxproj|solutionrelative:text_26_12_9\\CSY2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 123,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CSY2.c",
+              "DocumentMoniker": "D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_9\\text_26_12_9\\CSY2.c",
+              "RelativeDocumentMoniker": "text_26_12_9\\CSY2.c",
+              "ToolTip": "D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_9\\text_26_12_9\\CSY2.c",
+              "RelativeToolTip": "text_26_12_9\\CSY2.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-09T11:34:27.167Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 277,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CSY.c",
+              "DocumentMoniker": "D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_9\\text_26_12_9\\CSY.c",
+              "RelativeDocumentMoniker": "text_26_12_9\\CSY.c",
+              "ToolTip": "D:\\\u7C73\u5947\u4E0D\u5999\u5C4B\\great-code\\text_26_12_9\\text_26_12_9\\CSY.c*",
+              "RelativeToolTip": "text_26_12_9\\CSY.c*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-09T11:21:11.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -56,7 +56,7 @@
 //	return 0;
 //}//11 11 11 11 11
 
-test()
+void test(void)
 {
 	static int n = 10;
 	n++;
@@ -71,5 +71,5 @@ int main()
 		test();
 	}
 	return 0;
-}//11 12 11 11 11
+}//11 12 13 14 15
  
